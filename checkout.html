@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complete Your Booking - Seaside Hotel</title>
+    <link rel="stylesheet" href="checkout-styles.css"> 
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400;300&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="index.html" class="logo">Seaside Hotel</a>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="rooms.html">Rooms</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+
+    <div class="checkout-page-container container">
+        
+        <h2 class="page-title">Finalize Your Booking</h2>
+
+        <div class="checkout-layout">
+            
+            <div class="booking-details-column">
+                
+                <section class="section-box room-summary">
+                    <h3><i class="fas fa-bed"></i> Booking Details</h3>
+                    <div class="room-info">
+                        <div class="room-image-small"></div>
+                        <div class="text-info">
+                            <h4>Ocean View Suite</h4>
+                            <p>Check-in: <span>10 Dec, 2025</span></p>
+                            <p>Check-out: <span>12 Dec, 2025</span></p>
+                            <p>Nights: <span>2</span> | Guests: <span>2</span></p>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="section-box guest-info">
+                    <h3><i class="fas fa-user"></i> Guest Information</h3>
+                    <form id="guest-form">
+                        <div class="form-group"><label for="name">Full Name</label><input type="text" id="name" placeholder="John Doe" required></div>
+                        <div class="form-group"><label for="email">Email Address</label><input type="email" id="email" placeholder="email@example.com" required></div>
+                        <div class="form-group"><label for="phone">Phone Number</label><input type="tel" id="phone" placeholder="+1 (555) 555-5555" required></div>
+                        <div class="form-group"><label for="requests">Special Requests (Optional)</label><textarea id="requests" rows="3" placeholder="e.g., Non-smoking room, high floor..."></textarea></div>
+                    </form>
+                </section>
+            </div>
+
+            <div class="payment-summary-column">
+                
+                <section class="section-box price-summary">
+                    <h3><i class="fas fa-receipt"></i> Price Summary</h3>
+                    <div class="price-line"><span>2 Nights (Ocean View Suite)</span><span>$500.00</span></div>
+                    <div class="price-line"><span>Taxes & Fees (15%)</span><span>$75.00</span></div>
+                    <div class="price-total"><span>Total Due Now</span><span class="total-amount">$575.00</span></div>
+                </section>
+
+                <section class="section-box payment-form">
+                    <h3><i class="fas fa-credit-card"></i> Payment Information</h3>
+                    <form id="payment-form" action="confirmation.html" method="GET"> 
+                        <div class="accepted-cards"><i class="fab fa-cc-visa"></i><i class="fab fa-cc-mastercard"></i><i class="fab fa-cc-amex"></i></div>
+                        <div class="form-group"><label for="card-number">Card Number</label><input type="text" id="card-number" placeholder="XXXX XXXX XXXX XXXX" required></div>
+                        <div class="form-row">
+                            <div class="form-group half-width"><label for="expiry">Expiry Date</label><input type="text" id="expiry" placeholder="MM/YY" required></div>
+                            <div class="form-group half-width"><label for="cvv">CVV <i class="fas fa-lock"></i></label><input type="text" id="cvv" placeholder="123" required></div>
+                        </div>
+
+                        <button type="submit" class="btn primary-btn final-pay-btn">
+                            Complete Booking and Pay $575.00
+                        </button>
+                        
+                        <p class="security-note"><i class="fas fa-shield-alt"></i> Secure payment processed via SSL.</p>
+                    </form>
+                </section>
+            </div>
+            
+        </div>
+    </div>
+</body>
+</html>
+
+    <script src="nav.js"></script>
